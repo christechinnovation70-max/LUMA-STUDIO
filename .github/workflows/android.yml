@@ -13,7 +13,7 @@ concurrency:
 jobs:
   build:
     name: Unit tests & debug APK
-    runs-on: ubuntu-22.04
+    runs-on: macos-latest
 
     steps:
       - name: Checkout
