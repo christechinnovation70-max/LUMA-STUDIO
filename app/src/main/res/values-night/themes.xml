@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The editor is always dark, like iOS Photos, so the night variant is
+         intentionally identical to the day variant. -->
+    <style name="Theme.LumaStudio" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/luma_background</item>
+        <item name="android:statusBarColor">@color/luma_background</item>
+        <item name="android:navigationBarColor">@color/luma_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

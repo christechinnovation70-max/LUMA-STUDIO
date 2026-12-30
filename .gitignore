@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+*/build/
+gradle-app.setting
+!gradle-wrapper.jar
+.cxx/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+.navigation/
+captures/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Logs
+*.log
+
+# Keystores / secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Sandbox-local tooling (never commit)
+.arena/
+.arena-tools/
+tools/
