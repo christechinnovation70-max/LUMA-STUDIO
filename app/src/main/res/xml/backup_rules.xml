@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Edit recipes are tiny text files; they are safe to back up. -->
+    <include domain="file" path="recipes/" />
+</full-backup-content>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luma Studio</string>
+
+    <!-- Editor chrome -->
+    <string name="cd_close">Close editor</string>
+    <string name="cd_done">Export photo</string>
+    <string name="cd_undo">Undo</string>
+    <string name="cd_redo">Redo</string>
+    <string name="cd_reset">Reset all adjustments</string>
+    <string name="cd_compare">Hold to see the original photo</string>
+    <string name="cd_import">Choose a photo</string>
+    <string name="original_label">Original</string>
+    <string name="rendering">Rendering…</string>
+
+    <!-- Modes -->
+    <string name="mode_adjust">Adjust</string>
+    <string name="mode_crop">Crop</string>
+    <string name="mode_filters">Filters</string>
+
+    <!-- Adjustments -->
+    <string name="adjust_exposure">Exposure</string>
+    <string name="adjust_brightness">Brightness</string>
+    <string name="adjust_contrast">Contrast</string>
+    <string name="adjust_highlights">Highlights</string>
+    <string name="adjust_shadows">Shadows</string>
+    <string name="adjust_saturation">Saturation</string>
+    <string name="adjust_warmth">Warmth</string>
+    <string name="adjust_tint">Tint</string>
+    <string name="adjust_sharpness">Sharpness</string>
+    <string name="reset_adjustments">Reset adjustments</string>
+
+    <!-- Crop -->
+    <string name="crop_straighten">Straighten</string>
+    <string name="crop_rotate_left">Rotate left</string>
+    <string name="crop_rotate_right">Rotate right</string>
+    <string name="crop_flip_horizontal">Flip horizontally</string>
+    <string name="crop_flip_vertical">Flip vertically</string>
+    <string name="crop_free">Free</string>
+    <string name="crop_original">Original</string>
+    <string name="crop_square">Square</string>
+    <string name="crop_widescreen">Widescreen</string>
+    <string name="crop_tall">Tall</string>
+    <string name="crop_hint">Drag the corners to crop</string>
+
+    <!-- Import / errors -->
+    <string name="import_title">Luma Studio</string>
+    <string name="import_subtitle">Professional photo editing, right on your phone.</string>
+    <string name="import_action">Choose a photo</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_decode">That file could not be read as an image.</string>
+    <string name="error_export">The photo could not be saved.</string>
+    <string name="error_permission">Permission is required to save photos on this device.</string>
+    <string name="export_in_progress">Saving high-quality JPEG…</string>
+    <string name="export_success">Saved to Pictures/Luma Studio</string>
+    <string name="export_retry">Retry</string>
+    <string name="export_again">Export</string>
+
+    <!-- Content descriptions for filters -->
+    <string name="cd_filter_thumbnail">%1$s filter preview</string>
+</resources>
