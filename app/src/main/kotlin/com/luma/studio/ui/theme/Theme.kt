@@ -1,6 +1,5 @@
 package com.luma.studio.ui.theme
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
@@ -31,8 +30,6 @@ private val LumaColorScheme = darkColorScheme(
  */
 @Composable
 fun LumaTheme(content: @Composable () -> Unit) {
-    @Suppress("UNUSED_EXPRESSION")
-    isSystemInDarkTheme() // kept as documentation of the deliberate choice
     MaterialTheme(
         colorScheme = LumaColorScheme,
         typography = LumaTypography,
