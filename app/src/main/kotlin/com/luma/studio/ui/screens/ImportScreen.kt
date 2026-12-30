@@ -43,8 +43,7 @@ fun ImportScreen(
             .fillMaxSize()
             .background(
                 Brush.radialGradient(
-                    Color(0xFF201A0C),
-                    LumaBackground,
+                    colors = listOf(Color(0xFF201A0C), LumaBackground),
                     radius = 1100f,
                 ),
             ),
